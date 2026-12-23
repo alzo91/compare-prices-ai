@@ -133,7 +133,7 @@ export function ResultSheet({
       footerComponent={renderFooter}
       backgroundStyle={{ backgroundColor: colors.surface }}
       handleIndicatorStyle={{ backgroundColor: colors.border }}
-      style={styles.sheet}
+      style={[styles.sheet, { backgroundColor: colors.surface }]}
     >
       <BottomSheetView style={{ paddingBottom: footerHeight }}>
         <View onLayout={(e) => setSummaryHeight(e.nativeEvent.layout.height)}>
