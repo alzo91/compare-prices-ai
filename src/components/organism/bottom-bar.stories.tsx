@@ -4,7 +4,7 @@ import { View } from 'react-native';
 
 import { BottomBar } from './bottom-bar';
 
-// BottomBar only reads `state`, `descriptors` and `navigation`; fake just those.
+// BottomBar only reads `state`, `descriptors`, `emitter` and `navigateToTab`; fake just those.
 function makeProps(activeIndex: number): BottomTabBarProps {
   const routes = [
     { key: 'index-key', name: 'index' },
@@ -17,10 +17,8 @@ function makeProps(activeIndex: number): BottomTabBarProps {
   return {
     state: { index: activeIndex, routes },
     descriptors,
-    navigation: {
-      emit: () => ({ defaultPrevented: false }),
-      navigate: () => {},
-    },
+    emitter: { emit: () => ({ defaultPrevented: false }) },
+    navigateToTab: () => {},
   } as unknown as BottomTabBarProps;
 }
 

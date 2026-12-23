@@ -61,8 +61,8 @@ The designer was exported to [html](./Designer/html/Comparador%20de%20Preços.dc
 
 ### Development
 
-- Expo SDK 57 + Expo Router, iOS/Android only. Folder structure and conventions: [README.md](./README.md).
-- Expo changes every SDK — check versioned docs (`https://docs.expo.dev/versions/v57.0.0/`) before using an Expo API.
+- Expo SDK 58 + Expo Router, iOS/Android only. Folder structure and conventions: [README.md](./README.md).
+- Expo changes every SDK — check versioned docs (`https://docs.expo.dev/versions/v58.0.0/`) before using an Expo API.
 - Install packages with `npx expo install <pkg>`. Run `npm run typecheck` before declaring a task done.
 - Never create or edit `ios/` / `android/` by hand — configure native behavior in `app.json`.
 

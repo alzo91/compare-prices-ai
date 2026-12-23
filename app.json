@@ -29,15 +29,7 @@
           "resizeMode": "contain"
         }
       ],
-      "expo-localization",
-      [
-        "expo-build-properties",
-        {
-          "ios": {
-            "enableSceneSupport": true
-          }
-        }
-      ]
+      "expo-localization"
     ],
     "experiments": {
       "typedRoutes": true,

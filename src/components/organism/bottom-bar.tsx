@@ -15,7 +15,7 @@ const TAB_ICONS: Record<string, IconName> = {
 };
 
 // Tab bar from the Home / Ajustes designs: Comparações · "+" FAB · Ajustes.
-export function BottomBar({ state, descriptors, navigation }: BottomTabBarProps) {
+export function BottomBar({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps) {
   const { colors, palette } = useTheme();
   const { t } = useI18n();
   const insets = useSafeAreaInsets();
@@ -26,13 +26,13 @@ export function BottomBar({ state, descriptors, navigation }: BottomTabBarProps)
     const color = isFocused ? palette.terracota[800] : colors.textMuted; // active: "nav label"
 
     const onPress = () => {
-      const event = navigation.emit({
+      const event = emitter.emit({
         type: 'tabPress',
         target: route.key,
         canPreventDefault: true,
       });
       if (!isFocused && !event.defaultPrevented) {
-        navigation.navigate(route.name, route.params);
+        navigateToTab(route.key);
       }
     };
 

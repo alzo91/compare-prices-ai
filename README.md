@@ -3,7 +3,7 @@
 Mobile app (iOS / Android) that shows which product is the cheapest per unit of measure.
 Product rules and unit-conversion table: [AGENTS.md](./AGENTS.md). Screens: [Designer/images](./Designer/images).
 
-- **Framework**: Expo SDK 57 + Expo Router (file-based routes), TypeScript (strict)
+- **Framework**: Expo SDK 58 + Expo Router (file-based routes), TypeScript (strict)
 - **Platforms**: iOS and Android only — no web build
 
 ## Getting started
@@ -42,8 +42,6 @@ npm start -- -c            # back to the normal app (clear Metro cache after swi
 - Add a story: create `<component>.stories.tsx` under `src/components/**` (CSF with `Meta` /
   `StoryObj` from `@storybook/react-native`, `args` + `argTypes` for Controls). Metro regenerates
   `.rnstorybook/storybook.requires.ts` on start.
-- `@storybook/react-native` declares `react-native-safe-area-context@5.8.0` as an exact peer; the
-  SDK 57 pin is `~5.7.0`, so `package.json` has an `overrides` entry to keep the Expo version.
 
 ## Project structure
 

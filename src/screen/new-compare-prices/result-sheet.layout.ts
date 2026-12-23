@@ -14,7 +14,10 @@ export function becameComplete(wasValid: boolean, isValid: boolean): boolean {
 }
 
 export const styles = StyleSheet.create({
+  // The view with the shadow also needs a solid background (set in the component), or iOS has to
+  // work the shadow out from its children every frame. The radius matches the library's background.
   sheet: {
+    borderRadius: 15,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: -2 },
     shadowOpacity: 0.12,
