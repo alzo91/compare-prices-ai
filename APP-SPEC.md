@@ -17,7 +17,7 @@ Product rules and unit table: [AGENTS.md](./AGENTS.md). Folder structure: [READM
 ### Why Expo
 - The designs are phone screens (bottom bar, "+" FAB, modal form) — a native app matches them best.
 - One TypeScript codebase ships to both stores; EAS handles builds, signing and submission.
-- Expo SDK 57 + Expo Router give file-based navigation and the native modules we need (MMKV).
+- Expo SDK 58 + Expo Router give file-based navigation and the native modules we need (MMKV).
 
 ### Web
 Not part of 1.0: `app.json` targets only `ios` and `android`, and there is no web script.
